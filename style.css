@@ -161,3 +161,6 @@ a{color:inherit}
   .unit-num{font-size:2.2rem}
   .unit-icon{width:54px;height:54px;font-size:1.7rem}
 }
+.svg-ico{width:1.4em;height:1.4em;display:inline-block;vertical-align:middle}
+.biz-card.u-battery .biz-icon{color:var(--a2)}
+.unit-icon .svg-ico{color:#fff}
