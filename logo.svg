@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128" role="img" aria-label="KRG Agencies">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd43b"/><stop offset="1" stop-color="#ff9f00"/></linearGradient></defs>
+  <g>
+    <rect width="128" height="128" rx="28" fill="url(#g)"/>
+    <rect x="22" y="24" width="84" height="54" rx="9" fill="#111"/>
+    <text x="64" y="68" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="31" fill="#ffc400" letter-spacing="1">KRG</text>
+    <rect x="58" y="78" width="12" height="9" fill="#111"/>
+    <path d="M30 108 q2-12 12-13 l8-6 h28 l8 6 q10 1 12 13 z" fill="#111"/>
+    <circle cx="45" cy="109" r="6" fill="#111" stroke="#ffc400" stroke-width="3"/>
+    <circle cx="83" cy="109" r="6" fill="#111" stroke="#ffc400" stroke-width="3"/>
+  </g>
+  <text x="146" y="62" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="46" fill="#ffc400">KRG</text>
+  <text x="146" y="96" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" letter-spacing="6" fill="#ffffff">AGENCIES</text>
+</svg>

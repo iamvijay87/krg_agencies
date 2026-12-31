@@ -124,3 +124,5 @@ a{color:inherit}
   .footer{padding-bottom:64px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.logo-img{height:44px;width:auto;display:block}
+.footer .logo-img{height:52px}
