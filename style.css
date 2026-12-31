@@ -127,3 +127,37 @@ a{color:inherit}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .logo-img{height:44px;width:auto;display:block}
 .footer .logo-img{height:52px}
+
+/* ===== per-business identity ===== */
+.u-taxi{--a:#ffc400;--a2:#ff9f00;--at:#111;--soft:#fff6d6}
+.u-battery{--a:#22c55e;--a2:#15803d;--at:#fff;--soft:#e6f9ee}
+.u-led{--a:#8b5cf6;--a2:#5b21b6;--at:#fff;--soft:#efe9ff}
+.u-finance{--a:#0ea5e9;--a2:#075985;--at:#fff;--soft:#e3f4fd}
+
+.unit{padding-top:0;background:#fff;border-top:1px solid var(--line)}
+.unit .section-head{margin-top:40px}
+.unit .eyebrow{color:var(--a2)}
+.unit .icon{background:var(--soft)}
+.unit .card{border-top:4px solid var(--a)}
+.unit .cta-card{background:var(--a2);border-color:var(--a2)}
+.unit .cta-card p{color:rgba(255,255,255,.85)}
+.unit .cta-card .btn{background:#fff;border-color:#fff;color:#111}
+.unit .btn:not(.btn-dark):not(.btn-sm){background:var(--a);border-color:var(--a);color:var(--at)}
+.unit .btn:not(.btn-dark):not(.btn-sm):hover{background:var(--a2);border-color:var(--a2);color:#fff}
+.unit .pill{border-bottom:3px solid var(--a)}
+
+.unit-banner{background:linear-gradient(120deg,var(--a),var(--a2));color:var(--at);padding:34px 0}
+.unit-banner-in{display:flex;align-items:center;gap:18px}
+.unit-num{font-size:3rem;font-weight:900;opacity:.35;line-height:1}
+.unit-icon{width:68px;height:68px;border-radius:18px;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:2.2rem;flex-shrink:0}
+.unit-name{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2}
+.unit-tag{opacity:.85}
+
+.biz-card{border-top-color:var(--a)}
+.biz-card .link{color:var(--a2)}
+
+@media(max-width:700px){
+  .unit-banner{padding:24px 0}
+  .unit-num{font-size:2.2rem}
+  .unit-icon{width:54px;height:54px;font-size:1.7rem}
+}
