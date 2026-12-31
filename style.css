@@ -37,10 +37,10 @@ a{color:inherit}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 
 /* business cards overlapping hero */
-.biz{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:-64px;position:relative;z-index:2}
+.biz{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:-64px;position:relative;z-index:2}
 .biz-card{background:#fff;border-radius:var(--r);padding:28px;box-shadow:var(--sh);text-decoration:none;border-top:6px solid var(--y);display:flex;flex-direction:column;gap:6px;transition:.2s}
 .biz-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
-.biz-card.taxi{border-top-color:var(--k)}
+
 .biz-icon{font-size:2.2rem}
 .biz-card h2{font-size:1.4rem}
 .biz-card p{color:var(--g)}
@@ -87,7 +87,7 @@ a{color:inherit}
 
 /* footer */
 .footer{background:var(--k);color:#bbb;padding-top:48px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:32px;padding-bottom:36px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1.2fr 1.4fr;gap:32px;padding-bottom:36px}
 .footer p{margin-top:12px;max-width:320px}
 .footer h4{color:#fff;margin-bottom:10px}
 .footer a:not(.brand),.footer .addr{display:block;color:#bbb;text-decoration:none;padding:3px 0}
@@ -99,6 +99,7 @@ a{color:inherit}
 
 /* tablet */
 @media(max-width:900px){
+  .biz{grid-template-columns:1fr 1fr}
   .grid-4{grid-template-columns:repeat(2,1fr)}
   .grid-6{grid-template-columns:repeat(3,1fr)}
   .grid-3{grid-template-columns:1fr}
